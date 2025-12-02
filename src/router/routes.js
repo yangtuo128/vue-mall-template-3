@@ -26,6 +26,12 @@ const frameIn = [
     name: 'user',
     meta: { auth: 1, title: '我的' },
     component: () => import('@/views/user/User')
+  },
+  {
+    path: '/sale',
+    name: 'sale',
+    meta: { auth: 0, title: '特价' },
+    component: () => import('@/views/sale/Sale')
   }
 ]
 
